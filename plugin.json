@@ -3,7 +3,7 @@
   "name": "nigu-miaomiao",
   "title": "拟股喵喵",
   "description": "A股 / 港股 / 美股实时行情：自选股、指数、分时图与涨跌一眼看清。",
-  "author": "Light_PolarisCN",
+  "author": "海湾上的北辰",
   "version": "1.0.0",
   "main": "index.html",
   "preload": "preload.js",
